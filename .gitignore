@@ -1,0 +1,27 @@
+assets/external/
+.states
+*.py[cod]
+*.db
+__pycache__/
+.web
+# --- Reflex Framework ---
+.web/
+.states/
+assets/
+*.db
+*.db-journal
+
+# --- Python & Environment ---
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+env/
+.env
+
+# --- Local IDE & System ---
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
